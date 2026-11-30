@@ -5638,5 +5638,17 @@
     "gender": "Female",
     "img_src": "https://media.mapotic.com/cdn-cgi/image/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3800603/0bebvd-theresa-photo-cropped.jpg",
     "tag_location": "Isla Mujeres, Mexico"
+  },
+  "3920277": {
+    "shark_id": 3920277,
+    "name": "JTS#1",
+    "weight": "103 lbs.",
+    "length": "6 ft. 11 in.",
+    "species": "Tiger Shark (Galeocerdo cuvier)",
+    "life_stage": "Juvenile",
+    "description": "The Centre S&eacute;curit&eacute; Requin (Shark Safety Center) tagging program of Reunion Island aims to track the short- and medium-term movements of potentially dangerous sharks, starting with juvenile tiger sharks, in order to offer alternatives to current preventative fishing operations while maintaining an adequate level of safety in frequented areas. The use of satellite tags will allow for real-time tracking of the animals&#39; movements after their capture and will serve as an awareness and communication tool. These sharks will also be equipped with internal acoustic tags capable of transmitting for 10 years, firstly to alert the public to their presence via receivers deployed in real time in areas of interest, and secondly to track their movements via a network of passive receivers deployed around the island, checked every six months, and in the southwest Indian Ocean in collaboration with partner networks.",
+    "gender": "Female",
+    "img_src": "https://media.mapotic.com/i/metadata=none,width=400,height=266,fit=crop/https://media.mapotic.com/media/image/geo/3413/3920277/glwnp0-tiger-shark-pic1.jpg",
+    "tag_location": "Saint Gilles (Reunion Island)"
   }
 }
